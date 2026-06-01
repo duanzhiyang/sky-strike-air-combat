@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sky Strike 3D</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="air-combat-3d.css">
+  </head>
+  <body>
+    <main class="sim-shell">
+      <canvas id="simCanvas" aria-label="3D air combat simulator"></canvas>
+
+      <section class="hud top-left">
+        <div class="readout">
+          <span>速度</span>
+          <strong id="speedValue">0</strong>
+        </div>
+        <div class="readout">
+          <span>高度</span>
+          <strong id="altitudeValue">0</strong>
+        </div>
+        <div class="readout">
+          <span>油门</span>
+          <strong id="throttleValue">0%</strong>
+        </div>
+        <div class="readout">
+          <span>敌机</span>
+          <strong id="enemyValue">0</strong>
+        </div>
+      </section>
+
+      <section class="hud top-right">
+        <div class="mission" id="missionText">启动中</div>
+        <div class="target" id="targetText">寻找目标</div>
+      </section>
+
+      <div class="radar" aria-hidden="true">
+        <div class="sweep"></div>
+        <div id="radarDots"></div>
+      </div>
+
+      <div class="center-reticle" aria-hidden="true">
+        <span></span>
+      </div>
+
+      <section class="controls">
+        <b>Shift/Ctrl</b> 油门
+        <b>W/S</b> 俯仰
+        <b>A/D</b> 滚转转向
+        <b>Q/E</b> 偏航
+        <b>Space</b> 开火
+        <b>R</b> 重置
+      </section>
+
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <p class="eyebrow">3D AIR COMBAT</p>
+          <h1 id="overlayTitle">Sky Strike 3D</h1>
+          <p id="overlayText">从跑道加速起飞，寻找敌机并击落它们，然后返航降落。</p>
+          <button id="startButton" type="button">开始任务</button>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="air-combat-3d.js"></script>
+  </body>
+</html>

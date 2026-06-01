@@ -1,0 +1,16 @@
+{
+  "name": "new-chat",
+  "version": "1.0.0",
+  "main": "game.js",
+  "scripts": {
+    "dev": "python3 -m http.server 5173",
+    "test": "node --check game.js && node --check air-combat-3d.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "three": "^0.184.0"
+  }
+}

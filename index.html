@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sky Strike</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell" aria-label="Sky Strike airplane shooter">
+      <section class="game-frame">
+        <canvas id="gameCanvas" width="480" height="720" aria-label="Game canvas"></canvas>
+
+        <div class="hud" aria-live="polite">
+          <div class="hud-item">
+            <span class="hud-label">Score</span>
+            <strong id="scoreValue">0</strong>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">Lives</span>
+            <strong id="livesValue">3</strong>
+          </div>
+          <div class="hud-item status">
+            <span class="hud-label">State</span>
+            <strong id="stateValue">Ready</strong>
+          </div>
+        </div>
+
+        <div class="overlay" id="overlay">
+          <div class="overlay-panel">
+            <p class="eyebrow">Air Combat Arcade</p>
+            <h1 id="overlayTitle">Sky Strike</h1>
+            <p id="overlayText">WASD or arrow keys to move. Space fires. P pauses.</p>
+            <button id="primaryButton" type="button">Start Mission</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
